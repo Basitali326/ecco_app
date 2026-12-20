@@ -41,7 +41,7 @@ legacy/index.html           The original app (local only, not in git: it contain
 
 ## Local development
 
-Requirements: Node.js 20.9+.
+Requirements: Node.js 24.
 
 ```bash
 npm install

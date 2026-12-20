@@ -17,7 +17,7 @@
     "vercel-build": "prisma generate && prisma migrate deploy && next build"
   },
   "engines": {
-    "node": ">=20.9"
+    "node": "24.x"
   },
   "dependencies": {
     "@prisma/adapter-pg": "^7.10.1",
