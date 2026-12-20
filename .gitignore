@@ -20,3 +20,6 @@ Thumbs.db
 # The old single-file app contains its hard-coded password; keep it out of the public repo
 legacy/
 .claude/
+
+.vercel
+.env*
