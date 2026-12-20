@@ -1,0 +1,22 @@
+node_modules/
+.next/
+out/
+build/
+coverage/
+*.tsbuildinfo
+next-env.d.ts
+src/generated/
+
+# env files (never commit secrets)
+.env
+.env*.local
+.env.production
+.vercel
+
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# The old single-file app contains its hard-coded password; keep it out of the public repo
+legacy/
+.claude/
